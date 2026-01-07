@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form onsubmit="return validate()">
+      <label for="usrname">UserName : </label>
+      <input type="text" id="usrname" name="user_name" />
+      <br /><!--void tag-->
+      <br />
+
+      <label for="pass">Password : </label>
+      <input type="password" id="pass" name="password" />
+      <br />
+      <br />
+      <label for="conpass">Confirm Password: </label>
+      <input type="password" id="conpass" name="confirm" />
+      <br />
+      <br />
+      <label for="phn">Mobile Number: </label>
+      <input type="tel" name="numner" id="phn" />
+      <br />
+      <br />
+      <!-- <button id="loginbt">Login</button> -->
+      <input type="submit" value="login" />
+      <br />
+    </form>
+    <script src="signUpValidate.js"></script>
+  </body>
+</html>

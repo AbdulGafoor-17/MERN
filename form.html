@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <form onsubmit="return validate()" action="success.html" method="post">
+      <label for="usrname">UserName : </label>
+      <input type="text" id="usrname" name="user_name" />
+      <br /><!--void tag-->
+      <br />
+
+      <label for="pass">Password : </label>
+      <input type="password" id="pass" name="password" />
+      <br />
+      <br />
+      <!-- <button id="loginbt">Login</button> -->
+      <input type="submit" value="login" />
+      <br />
+    </form>
+    <script src="validations.js"></script>
+  </body>
+</html>

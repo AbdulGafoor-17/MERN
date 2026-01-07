@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <p id="demo"></p>
+    <script type="module">
+      import { age, stu } from "./module3.js";
+      let a = age[0];
+      let n = stu.name;
+      document.getElementById(
+        "demo"
+      ).innerHTML = `Player name is <b>${n}</b> ,age is <b>${a}</b> and plays for <b>South Africa</b>s`;
+    </script>
+  </body>
+</html>
